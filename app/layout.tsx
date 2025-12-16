@@ -1,5 +1,5 @@
 import "./globals.css";
-import Navbar from "@/app/components/Navbar";
+import Navbar from "@/app/(main-app)/components/Navbar";
 
 
 export default function RootLayout({
@@ -10,7 +10,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Navbar />
+ 
         {children}
       </body>
     </html>
